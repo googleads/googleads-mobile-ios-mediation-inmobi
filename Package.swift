@@ -49,7 +49,7 @@ let package = Package(
       name: "InMobiAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/inmobi/InMobiAdapter-11.6.0.0.zip",
-      checksum: "8e19989caaa6f75cce669b7e7fe81b5be8e5ee31bdf4b3c67d6aa86ad9600c2b"
+      checksum: "2f1781b7a77d50a527b5a1c3dcd9762361226642180fea7ffad6700b4c7f4ea0"
     ),
   ]
 )
