@@ -28,7 +28,7 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git",
-      exact: "11.5.0"
+      exact: "11.6.0"
     ),
     .package(
       url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
@@ -48,7 +48,7 @@ let package = Package(
     .binaryTarget(
       name: "InMobiAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/inmobi/InMobiAdapter-11.5.0.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/inmobi/InMobiAdapter-11.6.0.0.zip",
       checksum: "8e19989caaa6f75cce669b7e7fe81b5be8e5ee31bdf4b3c67d6aa86ad9600c2b"
     ),
   ]
